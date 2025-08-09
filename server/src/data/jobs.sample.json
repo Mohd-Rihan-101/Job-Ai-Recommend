@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Frontend Developer",
+    "company": "Pixel Labs",
+    "location": "Remote",
+    "skills": ["JavaScript", "React", "CSS", "HTML"],
+    "type": "Full-time",
+    "experience": "Fresher",
+    "url": "https://example.com/jobs/frontend-developer"
+  },
+  {
+    "title": "Backend Developer (Node.js)",
+    "company": "APIWorks",
+    "location": "Delhi",
+    "skills": ["Node.js", "Express", "MongoDB", "REST"],
+    "type": "Full-time",
+    "experience": "0-1 years",
+    "url": "https://example.com/jobs/backend-developer"
+  },
+  {
+    "title": "Full Stack Intern",
+    "company": "Startify",
+    "location": "Bengaluru",
+    "skills": ["JavaScript", "React", "Node.js", "MongoDB"],
+    "type": "Internship",
+    "experience": "Intern",
+    "url": "https://example.com/jobs/fullstack-intern"
+  },
+  {
+    "title": "React Developer",
+    "company": "UI Studio",
+    "location": "Mumbai",
+    "skills": ["React", "Redux", "TypeScript"],
+    "type": "Full-time",
+    "experience": "0-2 years",
+    "url": "https://example.com/jobs/react-dev"
+  },
+  {
+    "title": "Junior MERN Developer",
+    "company": "DevForge",
+    "location": "Remote",
+    "skills": ["MongoDB", "Express", "React", "Node.js"],
+    "type": "Full-time",
+    "experience": "Fresher",
+    "url": "https://example.com/jobs/junior-mern"
+  }
+]
